@@ -17,6 +17,16 @@ Built with **FastAPI, React, Google Gemini, FAISS, and SQLite**.
 - **Conversation management:** Create, rename, and delete conversations.
 - **Document management:** View and delete uploaded documents.
 
+
+## Application Screenshots
+
+### Dashboard
+![RAG Chatbot Dashboard](docs/screenshots/dashboard.png)
+
+### Multi-Document Question Answering
+![Multi-Document RAG Response](docs/screenshots/multi-document-chat.png)
+
+
 ## Technology Stack
 
 | Component | Technology |
