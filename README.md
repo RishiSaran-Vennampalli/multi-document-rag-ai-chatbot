@@ -30,6 +30,7 @@ Built with **FastAPI, React, Google Gemini, FAISS, and SQLite**.
 | Document Processing | PyMuPDF, python-docx |
 
 ## Architecture
+## Architecture
 
 ```mermaid
 flowchart TD
@@ -84,8 +85,8 @@ rag-ai-chatbot/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd rag-ai-chatbot
+git clone https://github.com/RishiSaran-Vennampalli/multi-document-rag-ai-chatbot.git
+cd multi-document-rag-ai-chatbot
 ```
 
 ### 2. Set up the Python backend
