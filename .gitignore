@@ -1,0 +1,41 @@
+﻿# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploaded documents and generated indexes
+uploads/
+document_indexes/
+*.faiss
+faiss_index.bin
+embedded_chunks.json
+
+# Private and test documents
+*.pdf
+*.docx
+*.txt
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+!requirements.txt

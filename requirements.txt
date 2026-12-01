@@ -1,0 +1,13 @@
+
+fastapi==0.165.0
+uvicorn==0.55.0
+python-multipart==0.0.34
+pydantic==2.14.4
+python-dotenv==1.2.4
+
+google-genai==3.6.1
+numpy==2.4.6
+faiss-cpu==1.16.0
+
+PyMuPDF==2.2
+python-docx==1.2.0
