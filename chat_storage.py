@@ -1,15 +1,8 @@
 import json
-import os
 import sqlite3
 from datetime import datetime, timezone
 
-
-# ==================================
-# DATABASE CONFIGURATION
-# ==================================
-
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-DB_PATH = os.path.join(BASE_DIR, "chat_history.db")
+from storage_config import DB_PATH
 
 
 def utc_now():

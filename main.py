@@ -48,7 +48,7 @@ from chat_storage import (
     update_document_status,
 )
 from document_indexer import build_document_index
-from rag_engine import chat_with_assistant, stream_chat_with_assistant
+from storage_config import UPLOAD_DIRECTORY, INDEX_DIRECTORY
 
 
 load_dotenv()
@@ -57,8 +57,6 @@ if not os.getenv("GEMINI_API_KEY"):
     raise RuntimeError("Gemini API key not found! Add GEMINI_API_KEY to your .env file.")
 
 BASE_DIR = Path(__file__).resolve().parent
-UPLOAD_DIRECTORY = BASE_DIR / "uploads"
-INDEX_DIRECTORY = BASE_DIR / "document_indexes"
 
 SUPPORTED_EXTENSIONS = {".pdf", ".docx", ".txt"}
 MAX_UPLOAD_BYTES = 20 * 1024 * 1024  # 20 MB
@@ -72,12 +70,19 @@ app = FastAPI(
     version="4.0.0",
 )
 
+FRONTEND_URL = os.getenv("FRONTEND_URL", "").rstrip("/")
+
+ALLOWED_ORIGINS = [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+]
+
+if FRONTEND_URL:
+    ALLOWED_ORIGINS.append(FRONTEND_URL)
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "http://localhost:5173",
-        "http://127.0.0.1:5173",
-    ],
+    allow_origins=ALLOWED_ORIGINS,
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],

@@ -16,6 +16,7 @@ from __future__ import annotations
 import os
 import re
 import time
+from storage_config import INDEX_DIRECTORY
 from pathlib import Path
 from typing import Any
 
@@ -46,8 +47,7 @@ SECONDS_BETWEEN_BATCHES = 2
 INITIAL_RETRY_DELAY_SECONDS = 30
 MAX_RETRY_DELAY_SECONDS = 120
 
-BASE_DIR = Path(__file__).resolve().parent
-INDEX_DIRECTORY = BASE_DIR / "document_indexes"
+from storage_config import INDEX_DIRECTORY
 
 
 def _get_client() -> genai.Client:
