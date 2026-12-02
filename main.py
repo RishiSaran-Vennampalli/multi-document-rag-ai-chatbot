@@ -49,6 +49,10 @@ from chat_storage import (
 )
 from document_indexer import build_document_index
 from storage_config import UPLOAD_DIRECTORY, INDEX_DIRECTORY
+from rag_engine import (
+    chat_with_assistant,
+    stream_chat_with_assistant,
+)
 
 
 load_dotenv()
