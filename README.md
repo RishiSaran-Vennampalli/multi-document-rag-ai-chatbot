@@ -4,6 +4,16 @@ An AI-powered document question-answering application that allows users to uploa
 
 Built with **FastAPI, React, Google Gemini, FAISS, and SQLite**.
 
+## 🚀 Live Demo
+
+**Try the application:**  
+https://multi-document-rag-ai-chatbot-ten.vercel.app
+
+**Backend API:**  
+https://multi-document-rag-ai-chatbot-oregon-test.onrender.com
+
+**Tech:** React + FastAPI + Gemini + FAISS
+
 ## Features
 
 - **Multi-format document upload:** Supports PDF, DOCX, and TXT files.
